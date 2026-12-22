@@ -1,23 +1,25 @@
-[![arckhe-jonespaella — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-jonespaella/)
-
 # arckhe-jonespaella — ARCKHÉ AI
 
-Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
+[![arckhe-jonespaella](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-jonespaella/)
 
-**URL:** https://linnoff88-dev.github.io/arckhe-jonespaella/
+**Conteúdo completo:** [https://linnoff88-dev.github.io/arckhe-jonespaella/](https://linnoff88-dev.github.io/arckhe-jonespaella/)
 
-## Estrutura
+## O que há neste repositório
 
-| Pasta | Conteúdo |
-|---|---|
-| `doc/` | Conteúdo publicado |
-| `img/` | Conteúdo publicado |
+- `doc`
+- `img`
+- `index.html`
+- `script.js`
+- `style.css`
 
-## Navegação
+## Na mesma família (N13)
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-jonespaella/)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-jonespaella)
+Outros projetos do núcleo **N13** — Educação ARCKHÉ (cursos temáticos avulsos):
+
+- [curso-monetizacao](https://linnoff88-dev.github.io/arckhe-curso-monetizacao/guia/)
+- [do-prompt-ao-papel](https://linnoff88-dev.github.io/arckhe-do-prompt-ao-papel/guia/)
+- [curso-cinema-ia](https://linnoff88-dev.github.io/arckhe-curso-cinema-ia/guia/)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-jonespaella](https://github.com/linnoff88-dev/arckhe-jonespaella)
+ARCKHÉ AI · [arckhe-jonespaella](https://github.com/linnoff88-dev/arckhe-jonespaella)
